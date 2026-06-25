@@ -1,0 +1,15 @@
+﻿global using Microsoft.AspNetCore.Http;
+global using Microsoft.AspNetCore.Mvc;
+global using SurveyBasket.BLL.Interfaces;
+global using SurveyBasket.BLL.Repositories;
+global using SurveyBasket.DAL.Data;
+global using MapsterMapper;
+global using Microsoft.EntityFrameworkCore;
+global using Mapster;
+global using SurveyBasket.DAL.Models;
+global using SurveyBasket.PL.Dtos.PollDtos;
+global using Microsoft.AspNetCore.Authorization;
+global using SurveyBasket.BLL.Abstractions;
+global using Azure;
+global using SurveyBasket.BLL.Dtos.AuthenticationDtos;
+global using SurveyBasket.PL.Dtos.AuthenticationDtos;
